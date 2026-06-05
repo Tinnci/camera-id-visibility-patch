@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  module:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check shell syntax
+        run: bash -n scripts/*.sh
+      - name: Create fixture blobs
+        run: scripts/create-fixtures.sh
+      - name: Build fixture module
+        run: scripts/build-module.sh profiles/ci-fixture.conf
+      - name: Inspect artifact
+        run: |
+          unzip -l build/dist/camera_id_visibility_patch-0.1.0.zip
+          test -f build/dist/camera_id_visibility_patch-0.1.0.zip.sha256

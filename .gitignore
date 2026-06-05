@@ -1,0 +1,12 @@
+build/
+local/
+*.zip
+*.so
+*.o
+*.bin
+*.apk
+*.apex
+*.img
+*.log
+.DS_Store
+

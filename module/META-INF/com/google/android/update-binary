@@ -1,0 +1,6 @@
+#!/system/bin/sh
+ui_print() { echo "$1"; }
+ui_print "Camera ID Visibility Patch"
+ui_print "Install with a KernelSU/Magisk-compatible manager."
+exit 0
+
