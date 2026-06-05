@@ -1,6 +1,6 @@
 id=camera_hiddenid_provider_patch
 name=Camera Hidden ID Provider Patch
-version=0.6.0
-versionCode=7
+version=1.0
+versionCode=10
 author=driezy
-description=Experimental KernelSU/Magisk module that widens provider/CameraService/framework camera ID visibility and allows ordinary Camera2 callers through the native hidden-ID availability gate.
+description=Systemless KernelSU/Magisk module that widens provider/CameraService/framework camera ID visibility and allows ordinary Camera2 callers through the native hidden-ID availability gate. Required companion for camera2_alias_lsposed_config 1.0.

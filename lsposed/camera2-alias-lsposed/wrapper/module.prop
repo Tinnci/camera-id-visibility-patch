@@ -1,0 +1,6 @@
+id=camera2_alias_lsposed_config
+name=Camera2 Alias LSPosed Config
+version=1.0
+versionCode=5
+author=driezy
+description=Installs LSPosed scope/config for the Camera2 alias compatibility hook targeting lv.mcprotector.mcpro24fps and com.driezy.camera2fileprobe. Does not modify system partitions. Requires camera_hiddenid_provider_patch 1.0.

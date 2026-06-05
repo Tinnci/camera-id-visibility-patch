@@ -1,0 +1,5 @@
+#!/system/bin/sh
+ui_print() { echo "$1"; }
+ui_print "Camera Hidden ID Provider Patch"
+ui_print "Install this module with KernelSU/Magisk manager, or copy it to /data/adb/modules."
+exit 0

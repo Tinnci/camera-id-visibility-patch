@@ -41,7 +41,19 @@ Outputs to `build/camera2-alias-lsposed.apk` and prints its sha256.
 
 ## Package as a KernelSU module
 
-The LSPosed module APK is wrapped into a KernelSU module that includes `modules_config.db` registering the hook and `module.prop`. See release zip `camera2_alias_lsposed_config-0.2.0.zip` for the wrapper layout. The wrapper script is part of the v0.2.0 release tooling and not committed here.
+The LSPosed module APK is wrapped into a KernelSU module. The wrapper lives in `wrapper/` and contains:
+
+```text
+wrapper/
+  module.prop            # id=camera2_alias_lsposed_config, version=1.0
+  post-fs-data.sh        # Backs up /data/adb/lspd/config/modules_config.db and installs our own
+  service.sh             # Boot-time wait, ensures the hook APK is installed
+  modules_config.db      # Pre-baked LSPosed scope/config database
+  README.md              # Per-module notes
+  META-INF/...           # Standard KernelSU/Magisk install metadata
+```
+
+To build the flashable zip, run `wrapper/build.sh` (or `make` from the parent). The script copies the freshly built `camera2-alias-lsposed.apk` into the wrapper tree and produces `camera2_alias_lsposed_config-1.0.zip` in `build/dist/`.
 
 ## Companion module
 
