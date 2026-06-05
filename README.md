@@ -16,13 +16,27 @@ The intended use is research and controlled device bring-up. A bad profile can b
 ## Repository Layout
 
 ```text
-module/                 Module template files
+module/                 Module template files (scriptable placeholder)
 profiles/               Example and CI patch profiles
 scripts/build-module.sh Build a flashable module zip from a profile
 scripts/patch-bytes.sh  Offset-based binary patch helper
 scripts/create-fixtures.sh
                         CI-only dummy inputs
 docs/                   Operational notes
+
+magisk/camera-hiddenid-provider-patch/
+                        Source tree of the camera_hiddenid_provider_patch
+                        KernelSU module (system-layer ID visibility).
+                        See magisk/camera-hiddenid-provider-patch/README.md.
+
+lsposed/camera2-alias-lsposed/
+                        Source tree of the camera2_alias_lsposed_config
+                        KernelSU module (process-layer ID compatibility
+                        for lv.mcprotector.mcpro24fps). The hook
+                        AndroidManifest.xml / Java / build.sh are
+                        committed; the wrapper module zip is published
+                        as a release asset only.
+                        See lsposed/camera2-alias-lsposed/README.md.
 ```
 
 ## Quick Start

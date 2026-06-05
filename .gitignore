@@ -8,5 +8,7 @@ local/
 *.apex
 *.img
 *.log
+*.idsig
+*.keystore
 .DS_Store
 

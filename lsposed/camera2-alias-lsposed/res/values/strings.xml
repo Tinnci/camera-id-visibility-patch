@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Camera2 Alias Patch</string>
+    <string name="xposed_description">Camera2 compatibility alias for hidden telephoto IDs.</string>
+</resources>
